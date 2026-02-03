@@ -145,17 +145,3 @@ src/
 
 ---
 
-## Future Enhancements
-
-* Frontend dashboard for link and analytics visualization
-* Advanced analytics (geo‑location, device and browser breakdown)
-* Custom and vanity URLs
-* Usage limits and rate plans per user
-* Redis caching for high‑traffic redirects
-* Cloud deployment with custom domains
-
----
-
-## License
-
-Open source — free to use for learning, experimentation, and extension.
